@@ -1,7 +1,7 @@
 //Comp 584 Project 7 - Day 1: Report Repair
 //Michael Rodriguez
 
-//Puzzle: https://adventofcode.com/2020/day/1
+
 
 //import the file system module
 const fs = require("fs");
@@ -10,7 +10,9 @@ const fs = require("fs");
 const numbers = fs.readFileSync("day1.txt", "utf8")
     .trim().split(/\r?\n/).map(Number);
 
+//seperate the parts to understand which function is for what
 
+//part 1
 //a function to find two numbers that add up to 2020
 function partOne()
 {
@@ -38,7 +40,7 @@ function partOne()
 
 }
 
-
+//part 2
 //a function to find three numbers that add up to 2020
 function partTwo()
 {
