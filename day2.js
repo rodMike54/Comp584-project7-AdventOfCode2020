@@ -1,5 +1,29 @@
 //Comp 584 Project 7 - Day 2: Password Philosophy
-//Michael Rodriguez
+// Michael Rodriguez
+
+//References: 
+//// https://nodejs.org/api/fs.html#fsreadfilesyncpath-options
+
+// trim() removes extra whitespace from the input.
+// https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/trim
+
+// split() separates the input into lines and password sections.
+// https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/split
+
+// Number() converts the password requirements into numbers.
+// https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number
+
+// Strict inequality checks if only one position matches.
+// https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Strict_inequality
+
+
+//Part 1 Logic
+// My approach is to separate the password requirements
+// from the actual password using split().
+// I then loop through each character and count how many
+// times the required letter appears.
+// If the count is within the allowed range, it is valid.
+
 
 //imports the file read module
 const fs = require("fs");
@@ -48,6 +72,12 @@ function partOne()
 
     return valid;
 }
+
+// Unlike Part 1, Part 2 checks specific positions
+// instead of counting how many times a letter appears.
+// I subtract 1 from each position because JavaScript
+// starts indexing at 0.
+// The password is valid when exactly one position matches.
 
 // Part 2
 function partTwo()

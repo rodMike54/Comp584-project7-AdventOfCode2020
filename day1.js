@@ -1,5 +1,21 @@
 //Comp 584 Project 7 - Day 1: Report Repair
-//Michael Rodriguez
+// Michael Rodriguez
+
+// References:
+// Node.js file system module for reading the input file.
+// https://nodejs.org/api/fs.html#fsreadfilesyncpath-options
+
+// trim() removes extra whitespace from the input.
+// https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/trim
+
+// split() separates the input into individual lines.
+// https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/split
+
+// map() converts each element using the Number function.
+// https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/map
+
+// Number() converts strings into numbers.
+// https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number
 
 
 
@@ -12,8 +28,16 @@ const numbers = fs.readFileSync("day1.txt", "utf8")
 
 //seperate the parts to understand which function is for what
 
-//part 1
-//a function to find two numbers that add up to 2020
+//Part 1 Logic:
+// My approach is to use two loops to compare each number
+// with the remaining numbers until their sum equals 2020.
+// Starting the second loop at i + 1 prevents checking
+// the same number twice or repeating a combination.
+// Once a pair is found, return the product.
+
+
+// part 1
+// a function to find two numbers that add up to 2020
 function partOne()
 {
 
@@ -39,6 +63,12 @@ function partOne()
     }
 
 }
+
+// Part 2 lodgic:
+// Part 2 uses the same logic as Part 1 but adds a third
+// loop because three numbers must add up to 2020.
+// Once the three numbers are found, return their product.
+//
 
 //part 2
 //a function to find three numbers that add up to 2020
